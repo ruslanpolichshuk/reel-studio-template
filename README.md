@@ -37,7 +37,7 @@
 
 ## Как пользоваться
 
-Всё содержимое этой папки загрузите в свой приватный репозиторий на GitHub (Add file → Upload files) и откройте репозиторий в агенте. Шаги — в файле «Задания».
+Этот пакет — шаблон репозитория. На GitHub нажмите **Use this template** → Create a new repository → **Private**: получите свою копию. Откройте её в агенте. Шаги — в файле «Задания».
 
 - `rules.md` агент превращает в `CLAUDE.md` (Claude Code) или `AGENTS.md` (Codex, Antigravity). Не успели — возьмите готовый `AGENTS.md`.
 - Шаблон ролика лежит в `scenes/remotion/`: логотип и шрифты уже в `public/`. Свой голос `voice.wav` агент кладёт в `scenes/remotion/public/audio/`.
