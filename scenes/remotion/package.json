@@ -1,0 +1,23 @@
+{
+  "name": "saryarqa-reel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Рилс Saryarqa «Латте Talqan»: готовый шаблон Remotion к занятию 3",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render SaryarqaReel out/reel.mp4 --concurrency=1",
+    "render:test": "remotion render SaryarqaReel out/test.mp4 --scale=0.5 --concurrency=1",
+    "still": "remotion still SaryarqaReel out/frame.png --frame=60",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}

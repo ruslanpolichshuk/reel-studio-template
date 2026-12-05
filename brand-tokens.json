@@ -1,0 +1,86 @@
+{
+  "name": "Saryarqa",
+  "color": {
+    "espresso": "#221A15",
+    "paper": "#F2EADB",
+    "straw": "#CDB27E",
+    "wormwood": "#8F9A7E",
+    "dusk": "#56656F",
+    "qyzyl": "#DC6343"
+  },
+  "accent": "qyzyl",
+  "font": {
+    "display": {
+      "family": "Cormorant",
+      "weights": [
+        500,
+        600
+      ],
+      "italic": true,
+      "source": "Google Fonts, OFL"
+    },
+    "text": {
+      "family": "Onest",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "source": "Google Fonts, OFL"
+    },
+    "note": {
+      "family": "Caveat",
+      "weights": [
+        500
+      ],
+      "source": "Google Fonts, OFL"
+    }
+  },
+  "space": {
+    "base": 8,
+    "scale": [
+      8,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96
+    ]
+  },
+  "radius": {
+    "card": 4,
+    "button": 999
+  },
+  "minText": {
+    "web": 16,
+    "printPt": 9,
+    "story": 40
+  },
+  "photoFrame": {
+    "side": 12,
+    "top": 12,
+    "bottom": 40,
+    "rotateDeg": [
+      -3,
+      3
+    ]
+  },
+  "voice": {
+    "words": [
+      "тёплый",
+      "неспешный",
+      "конкретный"
+    ],
+    "address": "вы",
+    "banned": [
+      "уникальный",
+      "атмосферный",
+      "незабываемый",
+      "лучший",
+      "самый вкусный в городе",
+      "данный",
+      "доводим до сведения"
+    ]
+  }
+}
